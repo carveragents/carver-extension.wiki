@@ -1,5 +1,3 @@
-# Carver Agents Chrome Extension - User Guide
-
 A comprehensive guide for installing, using, and troubleshooting the Carver Agents Chrome extension.
 
 ## 📥 Installation
