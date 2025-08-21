@@ -123,9 +123,6 @@ A: The extension requires:
 **Q: Is my data secure?**
 A: Yes. Your API key is stored locally in Chrome's secure storage. All communication with Carver Agents servers uses HTTPS encryption.
 
-**Q: Why am I not seeing any results immediately after adding a partner?**
-A: The system generates outcomes within 24 hours after a partner is added as we perform bulk processing of partners
-
 ### Usage Questions
 
 **Q: How do I know if I have new updates?**
@@ -144,6 +141,9 @@ A:
 
 **Q: How do I unsubscribe from a topic?**
 A: Click the filled star (★) button next to any subscribed topic to unsubscribe. The star will become empty (☆) when unsubscribed.
+
+**Q: Why am I not seeing any results immediately after adding a partner?**
+A: The system generates outcomes within 24 hours after a partner is added as we perform bulk processing of partners
 
 ### Troubleshooting Questions
 
