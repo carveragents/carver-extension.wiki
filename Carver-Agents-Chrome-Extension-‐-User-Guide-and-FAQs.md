@@ -55,6 +55,7 @@ A comprehensive guide for installing, using, and troubleshooting the Carver Agen
 2. Check if the extension is enabled at `chrome://extensions/`
 3. Look carefully at the right edge - it's designed to be subtle
 4. Try hovering along the right edge of the page
+5. The Carver Agents edge icon won't appear on Chrome system pages like chrome://extensions or chrome://history or the Chrome Web Store. This is a Chrome security feature that applies to all extensions.
 
 #### "Extension Not Ready" Error
 **Problem**: Clicking edge trigger shows "Extension not ready" message
