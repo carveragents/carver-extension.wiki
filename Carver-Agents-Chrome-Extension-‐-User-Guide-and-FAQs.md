@@ -123,11 +123,8 @@ A: The extension requires:
 **Q: Is my data secure?**
 A: Yes. Your API key is stored locally in Chrome's secure storage. All communication with Carver Agents servers uses HTTPS encryption.
 
-**Q: How often does the extension check for updates?**
-A: The extension automatically checks for new regulatory updates every 15 minutes. You can also manually refresh using the refresh button in the side panel.
-
-**Q: Can I customize the notification frequency?**
-A: Yes! You can adjust notification settings and refresh intervals in the extension's Settings panel.
+**Q: Why am I not seeing any results immediately after adding a partner?**
+A: The system generates outcomes within 24 hours after a partner is added as we perform bulk processing of partners
 
 ### Usage Questions
 
